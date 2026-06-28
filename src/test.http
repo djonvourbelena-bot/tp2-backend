@@ -1,0 +1,21 @@
+### Test API
+GET http://localhost:5000
+
+### Inscription
+POST http://localhost:5000/api/auth/register
+Content-Type: application/json
+
+{
+  "name": "Ali",
+  "email": "ali@mail.com",
+  "password": "123456"
+}
+
+### Connexion
+POST http://localhost:5000/api/auth/login
+Content-Type: application/json
+
+{
+  "email": "ali@mail.com",
+  "password": "123456"
+}
